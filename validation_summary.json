@@ -1,60 +1,149 @@
 {
-  "version": "v61.5.0-updated-model-2026-11-26",
+  "version": "v61.5.1-updated-model-2026-11-26",
+  "validationGeneratedAt": "2026-11-26T23:10:09+02:00",
+  "sourceVersion": "v61.5.0",
   "sourceWorkbook": "Updated Model_26.11.2026.xlsx",
-  "laminateFamilies": [
-    "418",
-    "428",
-    "618",
-    "648",
-    "648W",
-    "819",
-    "823",
-    "618 W",
-    "821M"
+  "changeScope": [
+    "Removed only the incorrect SELL PRICE PER KG result card from the Pouches output grid.",
+    "Updated visible/package/cache version identifiers to V61.5.1."
   ],
-  "thicknesses": {
-    "418": [
-      51
-    ],
-    "428": [
-      80
-    ],
-    "618": [
-      51,
-      56,
-      61,
-      66,
-      77,
-      86,
-      100
-    ],
-    "648": [
-      53,
-      63,
-      77,
-      100
-    ],
-    "648W": [
-      63
-    ],
-    "819": [
-      121
-    ],
-    "823": [
-      121
-    ],
-    "618 W": [
-      51
-    ],
-    "821M": [
-      78
-    ]
+  "preservation": {
+    "pouchAdditionalGrossProfit": true,
+    "updatedData20261126": true,
+    "passwordSuccess2026": true,
+    "landscapeComparisonSideBySide": true,
+    "laminateCalculationsUnchanged": true,
+    "pouchCalculationsUnchanged": true,
+    "compareMode": true,
+    "darkLight": true,
+    "qr": true,
+    "installApp": true,
+    "lock": true,
+    "pwa": true,
+    "existingUiAndWordingOtherwiseUnchanged": true
   },
-  "laminateRows": 8640,
-  "pouchRows": 12960,
-  "pouchAdditionalGrossProfit": true,
-  "landscapeComparisonSideBySide": true,
-  "passwordPreserved": true,
-  "modelDataBytes": 13640434,
-  "dataUnder25MB": true
+  "model": {
+    "laminateFamilies": [
+      "418",
+      "428",
+      "618",
+      "648",
+      "648W",
+      "819",
+      "823",
+      "618 W",
+      "821M"
+    ],
+    "thicknesses": {
+      "418": [
+        51
+      ],
+      "428": [
+        80
+      ],
+      "618": [
+        51,
+        56,
+        61,
+        66,
+        77,
+        86,
+        100
+      ],
+      "648": [
+        53,
+        63,
+        77,
+        100
+      ],
+      "648W": [
+        63
+      ],
+      "819": [
+        121
+      ],
+      "823": [
+        121
+      ],
+      "618 W": [
+        51
+      ],
+      "821M": [
+        78
+      ]
+    },
+    "laminateRows": 8640,
+    "pouchRows": 12960,
+    "modelDataBytes": 13640434,
+    "dataUnder25MB": true
+  },
+  "validation": {
+    "javascriptSyntax": "PASS",
+    "jsonSyntax": "PASS",
+    "targetedSourceDiff": "PASS",
+    "targetedRegressionAssertions": "PASS",
+    "headlessApplicationSmokeTest": "PASS",
+    "pouchesSellPricePerKgAbsent": "PASS",
+    "laminatesSellPricePerKgPreserved": "PASS",
+    "pouchAdditionalGrossProfitOperational": "PASS",
+    "noNaNInDefaultRenderedPouchOutput": "PASS",
+    "requiredFeatureMarkers": "PASS",
+    "sourceModelAndImagesByteIdentical": "PASS",
+    "zipIntegrity": "PASS"
+  },
+  "smokeTestValues": {
+    "defaultPouchPrice": 0.0916962855738577,
+    "pouchPriceWith10PercentAdditionalGrossProfit": 0.10188476174873078
+  },
+  "runtimeFiles": {
+    "index.html": {
+      "bytes": 16976,
+      "sha256": "258141b81301fc7070cef52e01d770823445bb590d863552d5d82b450e1d9d6d"
+    },
+    "model_data.json": {
+      "bytes": 13640434,
+      "sha256": "4f4ca5e717eedbd83b3ba26f3f34fa67666e154a446bfae74aa270a9febe9c1c"
+    },
+    "manifest.json": {
+      "bytes": 471,
+      "sha256": "e2c50087dc8ae7f686fad52696aac12e014aa229d30c9e9ab88ba6e0b2a38a2e"
+    },
+    "sw.js": {
+      "bytes": 507,
+      "sha256": "31131642b5946b9a32f47f3d811d30a0f52cfc1594e2ca05bce36a22b52fe149"
+    },
+    "bio4pack-logo-v16.png": {
+      "bytes": 40008,
+      "sha256": "d949b9857592df57245ae189d7b97a09b86c7a4356557d050eed45086a952193"
+    },
+    "icon-192.png": {
+      "bytes": 7102,
+      "sha256": "17907591a1657ba2384932e748805d2b78fe50789802804e0577194113a4fe8d"
+    },
+    "icon-512.png": {
+      "bytes": 20641,
+      "sha256": "046ac97697b35e878a1a86df26c915d1cac494600c61afbfff24e5d2982a9c0c"
+    },
+    "qr-code.png": {
+      "bytes": 2677,
+      "sha256": "3716bfc201c3cd1c4bdf5db15360928f6cd176102f508e56f57f9ebf6eceea86"
+    },
+    "qr-code-v16.png": {
+      "bytes": 2677,
+      "sha256": "3716bfc201c3cd1c4bdf5db15360928f6cd176102f508e56f57f9ebf6eceea86"
+    }
+  },
+  "requiredArchiveEntries": [
+    "index.html",
+    "model_data.json",
+    "manifest.json",
+    "sw.js",
+    "bio4pack-logo-v16.png",
+    "icon-192.png",
+    "icon-512.png",
+    "qr-code.png",
+    "qr-code-v16.png",
+    "VALIDATION_SUMMARY.txt",
+    "validation_summary.json"
+  ]
 }
