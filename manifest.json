@@ -1,6 +1,6 @@
 {
-  "name": "BIO4PACK Financial-Operational Pricing Suite v61.4.0",
-  "short_name": "BIO4PACK Finance",
+  "name": "BIO4PACK Pricing Suite v61.5.0",
+  "short_name": "BIO4PACK",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
